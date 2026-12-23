@@ -34,6 +34,18 @@ export default function SiteHeader() {
           {!isAdminArea && (
             <>
               <Link
+                href="/services"
+                className="hidden rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 dark:text-slate-200 dark:hover:bg-white/10 md:inline-block"
+              >
+                Services
+              </Link>
+              <Link
+                href="/about"
+                className="hidden rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 dark:text-slate-200 dark:hover:bg-white/10 md:inline-block"
+              >
+                About
+              </Link>
+              <Link
                 href="/request"
                 className="rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 dark:text-slate-200 dark:hover:bg-white/10"
               >

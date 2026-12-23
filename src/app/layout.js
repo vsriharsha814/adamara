@@ -7,6 +7,7 @@ import {
   COMPANY_NAME,
   COMPANY_SHORT_NAME,
   SITE_DESCRIPTION,
+  SEO_KEYWORDS,
   SITE_NAME,
   SITE_URL,
 } from "@/lib/site";
@@ -24,10 +25,11 @@ const geistMono = Geist_Mono({
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${COMPANY_SHORT_NAME} | Ad requests made simple | ${SITE_NAME}`,
+    default: `${COMPANY_SHORT_NAME} | Advertising agency in Hyderabad | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME} by ${COMPANY_SHORT_NAME}`,
   },
   description: SITE_DESCRIPTION,
+  keywords: SEO_KEYWORDS,
   applicationName: SITE_NAME,
   authors: [{ name: COMPANY_NAME }],
   creator: COMPANY_NAME,
