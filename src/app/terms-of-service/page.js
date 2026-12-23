@@ -1,5 +1,6 @@
 export const metadata = {
-  title: "Terms of Service | AdAmara",
+  title: "Terms of Service",
+  alternates: { canonical: "/terms-of-service" },
 };
 
 const LAST_UPDATED = "4 March 2026";

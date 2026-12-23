@@ -1,5 +1,8 @@
 export const metadata = {
-  title: "Contact | AdAmara",
+  title: "Contact us",
+  description:
+    "Contact Amaravati Communications by phone or email, and see our office and support hours.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
