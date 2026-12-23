@@ -11,6 +11,12 @@ export default function SiteFooter() {
             &copy; {currentYear} Amaravati Communications Pvt. Ltd. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
+            <Link href="/services" className="text-white/70 hover:text-white">
+              Services
+            </Link>
+            <Link href="/about" className="text-white/70 hover:text-white">
+              About
+            </Link>
             <Link href="/privacy-policy" className="text-white/70 hover:text-white">
               Privacy Policy
             </Link>

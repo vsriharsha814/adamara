@@ -1,5 +1,8 @@
 export const metadata = {
-  title: "Contact | AdAmara",
+  title: "Contact us",
+  description:
+    "Contact Amaravati Communications by phone or email, and see our office and support hours.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
@@ -24,11 +27,10 @@ export default function ContactPage() {
               <address className="not-italic text-gray-600 dark:text-slate-300">
                 Amaravati Communications Pvt. Ltd.
                 <br />
-                123 Business Park, Suite 456
+                {/* TODO: add the full street address and PIN code once confirmed. */}
+                Ameerpet, Hyderabad
                 <br />
-                Amaravati City, AM 54321
-                <br />
-                India
+                Telangana, India
               </address>
             </div>
           </div>
@@ -69,34 +71,15 @@ export default function ContactPage() {
             </svg>
             Key contacts
           </h2>
+          {/* TODO: add other team members here once the firm confirms who to list. */}
 
           <div className="space-y-5">
-            <div className="border-b border-gray-200 pb-4 dark:border-slate-700">
+            <div>
               <h3 className="font-medium text-gray-900 dark:text-slate-100">Hareesh Babu Vallabhaneni</h3>
               <p className="text-sm text-blue-600 dark:text-blue-400">Chairman</p>
               <p className="text-sm text-gray-600 dark:text-slate-300">
                 <a href="mailto:vallabhanenihb@gmail.com" className="hover:text-blue-600 dark:text-blue-300 dark:hover:text-blue-200">
                   vallabhanenihb@gmail.com
-                </a>
-              </p>
-            </div>
-
-            <div className="border-b border-gray-200 pb-4 dark:border-slate-700">
-              <h3 className="font-medium text-gray-900 dark:text-slate-100">Priya Sharma</h3>
-              <p className="text-sm text-blue-600 dark:text-blue-400">Marketing Director</p>
-              <p className="text-sm text-gray-600 dark:text-slate-300">
-                <a href="mailto:priya.sharma@amaravaticommunications.com" className="hover:text-blue-600 dark:text-blue-300 dark:hover:text-blue-200">
-                  priya.sharma@amaravaticommunications.com
-                </a>
-              </p>
-            </div>
-
-            <div>
-              <h3 className="font-medium text-gray-900 dark:text-slate-100">Anand Patel</h3>
-              <p className="text-sm text-blue-600 dark:text-blue-400">Customer Support Manager</p>
-              <p className="text-sm text-gray-600 dark:text-slate-300">
-                <a href="mailto:anand.patel@amaravaticommunications.com" className="hover:text-blue-600 dark:text-blue-300 dark:hover:text-blue-200">
-                  anand.patel@amaravaticommunications.com
                 </a>
               </p>
             </div>

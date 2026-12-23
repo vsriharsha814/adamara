@@ -1,5 +1,6 @@
 export const metadata = {
-  title: "Privacy Policy | AdAmara",
+  title: "Privacy Policy",
+  alternates: { canonical: "/privacy-policy" },
 };
 
 const LAST_UPDATED = "4 March 2026";

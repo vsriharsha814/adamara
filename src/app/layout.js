@@ -2,6 +2,15 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import StructuredData from "@/components/StructuredData";
+import {
+  COMPANY_NAME,
+  COMPANY_SHORT_NAME,
+  SITE_DESCRIPTION,
+  SEO_KEYWORDS,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,8 +23,33 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "AdAmara",
-  description: "Ad request portal for individuals and businesses. Amaravati Communications helps you submit and track ad requests.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: `${COMPANY_SHORT_NAME} | Advertising agency in Hyderabad | ${SITE_NAME}`,
+    template: `%s | ${SITE_NAME} by ${COMPANY_SHORT_NAME}`,
+  },
+  description: SITE_DESCRIPTION,
+  keywords: SEO_KEYWORDS,
+  applicationName: SITE_NAME,
+  authors: [{ name: COMPANY_NAME }],
+  creator: COMPANY_NAME,
+  publisher: COMPANY_NAME,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: SITE_NAME,
+    title: `${COMPANY_SHORT_NAME} | ${SITE_NAME}`,
+    description: SITE_DESCRIPTION,
+    locale: "en_IN",
+    images: [{ url: "/icon.png", width: 1376, height: 768, alt: SITE_NAME }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${COMPANY_SHORT_NAME} | ${SITE_NAME}`,
+    description: SITE_DESCRIPTION,
+    images: ["/icon.png"],
+  },
+  robots: { index: true, follow: true },
   icons: {
     icon: "/icon.png",
     apple: "/icon.png",

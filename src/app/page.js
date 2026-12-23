@@ -1,4 +1,11 @@
 import Link from "next/link";
+import ServicesGrid from "@/components/ServicesGrid";
+import ClientsList from "@/components/ClientsList";
+import { EXPERIENCE_LINE } from "@/lib/site";
+
+export const metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
@@ -6,15 +13,16 @@ export default function Home() {
       <div className="grid grid-cols-1 items-stretch gap-10 py-10 lg:grid-cols-2 lg:py-16">
         <div className="flex flex-col justify-center">
           <p className="inline-flex items-center rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700 dark:border-blue-500/30 dark:bg-blue-500/10 dark:text-blue-200">
-            Simple, guided ad requests
+            Advertising agency in Ameerpet, Hyderabad
           </p>
           <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-gray-900 dark:text-slate-100 sm:text-5xl">
-            A clearer way to request ads that actually ship.
+            Ads, video and voice, made in Hyderabad for Telangana, Andhra Pradesh and beyond.
           </h1>
           <p className="mt-4 text-lg leading-7 text-gray-600 dark:text-slate-300">
-            Amaravati Communications helps you submit complete ad requests with
-            the right details, timelines, and files — whether for personal use or
-            your business. The creative process stays fast and organized.
+            Amaravati Communications brings {EXPERIENCE_LINE} of advertising experience,
+            our own video and voice recording studios, and Reels and AI video production.
+            Send us a complete ad request with your details, timeline and files, and we take
+            it from there.
           </p>
 
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -107,6 +115,30 @@ export default function Home() {
           </div>
         </div>
       </div>
+
+      <section className="py-10" aria-labelledby="services-heading">
+        <div className="mb-6 flex items-end justify-between gap-4">
+          <h2 id="services-heading" className="text-2xl font-bold text-gray-900 dark:text-slate-100">
+            What we do
+          </h2>
+          <Link href="/services" className="text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400">
+            All services
+          </Link>
+        </div>
+        <ServicesGrid />
+      </section>
+
+      <section className="py-10" aria-labelledby="clients-heading">
+        <h2 id="clients-heading" className="mb-4 text-2xl font-bold text-gray-900 dark:text-slate-100">
+          Trusted by
+        </h2>
+        <ClientsList />
+        <p className="mt-6 text-sm text-gray-600 dark:text-slate-300">
+          <Link href="/about" className="font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400">
+            More about us
+          </Link>
+        </p>
+      </section>
     </div>
   );
 }
